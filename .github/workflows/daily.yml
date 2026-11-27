@@ -1,0 +1,15 @@
+
+name: Property Shorts Automation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 4 * * *"
+    - cron: "30 10 * * *"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check automation
+        run: echo "Property Shorts Indore automation is ready"
